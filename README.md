@@ -1,12 +1,12 @@
-```console
-$ whoami
-Le Manh Khang — Senior Software Engineer
+<img src="./terminal-card.svg" width="760" alt="Le Manh Khang — Senior Software Engineer">
+
 12+ years building software with .NET & SQL, including 7+ years on securities systems: real-time trading data, digital signatures, and bank integrations.
-```
 
 [Portfolio](https://lmk.vn/terminal/) · [LinkedIn](https://go.lmk.vn/linkedin) · [im@lmk.vn](mailto:im@lmk.vn)
 
 ## $ cat stack.txt
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,html,css,js,java,spring,py,fastapi,sqlite,linux,docker,opencv&perline=12" alt="Tech stack">
 
 | Area | Tools |
 |---|---|
@@ -54,6 +54,11 @@ Develop Windows and web applications with C#, .NET 4.8, Blazor, and SQL Server f
 - **Master of Computer Science** — University of Information Technology, VNU-HCM · 2024 – Present (expected 2027)
 - **Engineer's Degree in Information Technology** — Posts and Telecommunications Institute of Technology · 2010 – 2013
 - **Associate Degree in IT** — College of Information Technology · 2007 – 2010
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./snake/snake-dark.svg">
+  <img src="./snake/snake.svg" alt="Contribution graph snake">
+</picture>
 
 ---
 
