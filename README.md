@@ -20,5 +20,3 @@
 ---
 
 <sub>Full CV → <a href="https://lmk.vn/terminal/">lmk.vn</a> · Other views: <a href="https://lmk.vn/executive/?lang=en">Executive</a> · <a href="https://lmk.vn/terminal/">Terminal</a> · <a href="https://lmk.vn/editorial/?lang=en">Editorial</a> · <a href="https://lmk.vn/fintech/?lang=en">Fintech</a></sub>
-
-<img src="https://stats.lmk.vn/p.gif?site=github-profile" width="1" height="1" alt="">
